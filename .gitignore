@@ -1,0 +1,13 @@
+# Hasil makepkg
+src/
+pkg/
+*.pkg.tar.*
+*.tar.gz
+
+# Hasil workflow build
+dist/
+repo/
+.build.sh
+.build-user.sh
+latest.json
+upstream.tar.gz
