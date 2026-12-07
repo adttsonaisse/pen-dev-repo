@@ -32,7 +32,7 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("Pen-${pkgver}-linux-x64.tar.gz")
 source=(
-  "Pen-${pkgver}-linux-x64.tar.gz::https://github.com/highagency/pen-desktop-releases/releases/download/v${pkgver}/Pen-${pkgver}-linux-x64.tar.gz"
+  "Pen-${pkgver}-linux-x64.tar.gz::https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.1/Pen-2.0.1-linux-x64.tar.gz"
   'pen-dev.png'
   'LICENSE'
 )
