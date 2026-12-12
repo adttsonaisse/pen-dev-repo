@@ -2,7 +2,7 @@
 # Repack dari tarball resmi pen.dev (highagency/pen-desktop-releases). Tidak build dari source.
 
 pkgname=pen-dev-bin
-pkgver=2.0.2
+pkgver=2.0.3
 pkgrel=1
 pkgdesc='Pen — AI-powered design canvas (repack dari tarball resmi pen.dev)'
 arch=('x86_64')
@@ -32,12 +32,12 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("Pen-${pkgver}-linux-x64.tar.gz")
 source=(
-  "Pen-${pkgver}-linux-x64.tar.gz::https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.2/Pen-2.0.2-linux-x64.tar.gz"
+  "Pen-${pkgver}-linux-x64.tar.gz::https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.3/Pen-2.0.3-linux-x64.tar.gz"
   'pen-dev.png'
   'LICENSE'
 )
 sha256sums=(
-  '0f3b34a75bff9f48f19faf32dc3ad5e619364d742939f1141056a47cf2869989'
+  'fd077a10abb4537319572e29b657f2c305fba000e273724f7bd0e8a7853d3b30'
   '350c8ee7d693783fc20bdf80f4dceed1ee6f4ddb67476b7f6688a3d6a3e46590'
   'a2b5bf017e7ae36e8d7d97fcf2537962e2dea8beb3990ef77427a14ff6dcab6e'
 )
